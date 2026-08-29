@@ -1,0 +1,16 @@
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local scratch / spike artifacts
+*.local.md
+spike*.log
+tmp/
